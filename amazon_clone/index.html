@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Clone - Portfolio Project</title>
+
+    <!-- It loads external css from cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"
+    />
+    <!-- It loads kits from fontawesome -->
+    <script
+      src="https://kit.fontawesome.com/c2f1ac8930.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- It links amazon css -->
+    <link rel="stylesheet" href="amazon.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar-main" id="top-navbar">
+        <div class="nav-logo"></div>
+        <!-- Its Amazon Logo-->
+
+        <div class="nav-delivery">
+          <!--There is no CSS for it-->
+          <p class="nav-text-top">Deliver to</p>
+          <div class="nav-icon-box">
+            <i class="fa-solid fa-location-dot"></i>
+            <!-- It loads location sign-->
+            <span class="nav-text-bottom">Nepal</span>
+            <!--<i> and <span> are inline elements-->
+            <!-- Meaning of span is to make a same css for different words or things.-->
+          </div>
+        </div>
+
+        <div class="nav-search-container">
+          <select class="search-dropdown">
+            <option value="all">All</option>
+            <option value="games">Games</option>
+            <option value="books">Books</option>
+          </select>
+          <input type="text" placeholder="Search Amazon" class="search-input" />
+          <button class="search-submit-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+        <div class="nav-language">
+          <i class="fi fi-us"></i
+          ><!-- US Flag Icon-->
+          <span class="en">EN</span>
+          <i class="fa-solid fa-caret-down"></i>
+          <!--Down arrow icon-->
+        </div>
+
+        <div class="nav-user-account">
+          <p class="nav-text-top">Hello, Sandesh</p>
+          <p class="nav-text-bottom">
+            Account & Lists <i class="fa-solid fa-caret-down"></i>
+          </p>
+        </div>
+
+        <div class="nav-orders">
+          <p class="nav-text-top">Returns</p>
+          <p class="nav-text-bottom">& Orders</p>
+        </div>
+
+        <div class="nav-cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-label">Cart</span>
+        </div>
+      </nav>
+      <!--Here Our Main Navbar Ends-->
+
+      <nav class="navbar-sub">
+        <div class="menu-all"><i class="fa-solid fa-bars"></i> All</div>
+
+        <div class="rufus-pill">
+          <img src="rufus.png" alt="Rufus" class="rufus-icon" />
+          <span>Rufus</span>
+        </div>
+
+        <ul class="nav-menu-links">
+          <li>Today's Deals</li>
+          <li>Customer Service</li>
+          <li>Registry</li>
+          <li>Gift Cards</li>
+          <li>Sell</li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="hero-slider"></div>
+
+    <main class="content-container">
+      <div class="info-card">
+        <h2 class="card-title">Get your game on</h2>
+        <div
+          class="card-image-single"
+          style="background-image: url(game_on.jpg)"
+        ></div>
+        <a href="#" class="card-action-link">Shop gaming</a>
+      </div>
+
+      <div class="info-card">
+        <h2 class="card-title">Shop home essentials</h2>
+        <div class="card-flex-grid">
+          <div class="grid-item">
+            <img src="clean.jpg" alt="Cleaning" />
+            <p>Cleaning</p>
+          </div>
+          <div class="grid-item">
+            <img src="Bed.jpg" alt="Kitchen" />
+            <p>Bed</p>
+          </div>
+          <div class="grid-item">
+            <img src="homedecor.jpg" alt="Health" />
+            <p>Home Decoration</p>
+          </div>
+          <div class="grid-item">
+            <img src="homestorage.jpg" alt="Decor" />
+            <p>Home Storage</p>
+          </div>
+        </div>
+
+        <a href="#" class="card-action-link">Shop more</a>
+      </div>
+
+      <div class="info-card">
+        <h2 class="card-title">Shop home essentials</h2>
+        <div class="card-flex-grid">
+          <div class="grid-item">
+            <img src="kitchen.jpg" alt="Cleaning" />
+            <p>Cleaning</p>
+          </div>
+          <div class="grid-item">
+            <img src="home_impv.jpg" alt="Kitchen" />
+            <p>Bed</p>
+          </div>
+          <div class="grid-item">
+            <img src="Decor.jpg" alt="Health" />
+            <p>Home Decoration</p>
+          </div>
+          <div class="grid-item">
+            <img src="Be&Bath.jpg" alt="Decor" />
+            <p>Home Storage</p>
+          </div>
+        </div>
+
+        <a href="#" class="card-action-link">Shop more</a>
+      </div>
+    </main>
+    <main>
+      <div class="box-2">
+        <div class="title">Best Sellers in Books</div>
+        <div class="images">
+          <img src="/golden.jpg" />
+          <img src="/i_love.jpg" />
+          <img src="/let_them.jpg" />
+          <img src="/cuddle_bug.jpg" />
+          <img src="/llama.jpg" />
+          <img src="/dear.jpg" />
+          <img src="/correspondent.jpg" />
+        </div>
+      </div>
+
+      <div class="box-2">
+        <div class="title">Best Sellers in Books</div>
+        <div class="images">
+          <img src="/good.jpg" />
+          <img src="/precipice.jpg" />
+          <img src="/life.jpg" />
+          <img src="/alignent.jpg" />
+          <img src="/moral.jpg" />
+          <img src="/future.jpg" />
+          <img src="/nexus.jpg" />
+          <img src="/ape.jpg" />
+        </div>
+      </div>
+
+      <div class="box-last">
+        <hr class="top" />
+        <div class="title-last">See Personalized Recommendations</div>
+        <div class="sign-in">Sign in</div>
+        <div class="new">
+          <span>New customer?</span>
+          <a href="#"><div class="link">Start Here</div></a>
+          <hr class="bottom" />
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <a href="#top-navbar"><div class="footer-top">Back to top</div></a>
+<div class="footer-bottom">
+
+  <!-- Column 1 -->
+  <ul>
+    <div class="footer-info-top">Get to Know Us</div>
+    <li>Careers</li>
+    <li>Amazon Newsletter</li>
+    <li>About Amazon</li>
+    <li>Accessibility</li>
+    <li>Sustainability</li>
+    <li>Press Center</li>
+    <li>Investor Relations</li>
+    <li>Amazon Devices</li>
+    <li>Amazon Science</li>
+  </ul>
+
+  <!-- Column 2 -->
+  <ul>
+    <div class="footer-info-top">Make Money with Us</div>
+    <li>Sell on Amazon</li>
+    <li>Sell apps on Amazon</li>
+    <li>Supply to Amazon</li>
+    <li>Protect & Build Your Brand</li>
+    <li>Become an Affiliate</li>
+    <li>Become a Delivery Driver</li>
+    <li>Start a Package Delivery Business</li>
+    <li>Advertise Your Products</li>
+    <li>Self-Publish with Us</li>
+    <li>Become an Amazon Hub Partner</li>
+    <li> See More Ways to Make Money</li>
+  </ul>
+
+  <!-- Column 3 -->
+  <ul>
+    <div class="footer-info-top">Amazon Payment Products</div>
+    <li>Amazon Visa</li>
+    <li>Amazon Store Card</li>
+    <li>Amazon Secured Card</li>
+    <li>Amazon Business Card</li>
+    <li>Shop with Points</li>
+    <li>Credit Card Marketplace</li>
+    <li>Reload Your Balance</li>
+    <li>Gift Cards</li>
+    <li>Amazon Currency Converter</li>
+  </ul>
+
+  <!-- Column 4 -->
+  <ul>
+    <div class="footer-info-top">Let Us Help You</div>
+    <li>Your Account</li>
+    <li>Your Orders</li>
+    <li>Shipping Rates & Policies</li>
+    <li>Amazon Prime</li>
+    <li>Returns & Replacements</li>
+    <li>Manage Your Content and Devices</li>
+    <li>Recalls and Product Safety Alerts</li>
+    <li>Registry & Gift List</li>
+    <li>Help</li>
+  </ul>
+
+</div>
+      <div class="footer-legal-strip">
+        <div class="footer-legal-links">
+          <a href="#">Conditions of Use</a>
+          <a href="#">Privacy Notice</a>
+          <a href="#">Consumer Health Data Privacy Disclosure</a>
+          <a href="#">Your Ads Privacy Choices <i class="fa-solid fa-toggle-on"></i></a>
+        </div>
+        <div class="footer-copy">
+          &copy; 1996-2026, Amazon.com, Inc. or its affiliates
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
